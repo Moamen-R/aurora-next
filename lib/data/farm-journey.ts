@@ -1,0 +1,55 @@
+import { JourneyStop } from '@/types';
+
+export const JOURNEY_STOPS: JourneyStop[] = [
+  {
+    step: "01",
+    kicker: "Yirgacheffe • 2,050m",
+    title: "Hand-picked at dawn",
+    copy: "Heirloom cherries, selectively hand-picked at 5:30am when sugars peak. Only deep-red, 22° Brix+ cherries make the cut — 3 passes per tree.",
+    stat: "1,240 smallholders",
+    meta: "Gedeo Zone • Washed",
+    img: "/images/journey-harvest.jpg",
+    tint: "from-amber-900/15 to-transparent",
+  },
+  {
+    step: "02",
+    kicker: "Adado Station",
+    title: "48-hour washed",
+    copy: "Cherries floated, pulped within 6 hours, fermented 36h at 18°C, then canal-washed in mountain spring water. Raised African beds, 12-day slow dry.",
+    stat: "10.6% moisture",
+    meta: "Washed • Q-88+",
+    img: "/images/journey-wash.jpg",
+    tint: "from-sky-900/10 to-transparent",
+  },
+  {
+    step: "03",
+    kicker: "Oakland, CA • Roastery",
+    title: "Loring precision roast",
+    copy: "5kg batches. 11 test curves per lot. First crack logged to 0.1°C. Nitrogen-flush sealed <90s post-drop. Roast date laser-etched, not best-by fantasy.",
+    stat: "SCA 92.4 locked",
+    meta: "Loring S35 • Q-Graded",
+    img: "/images/journey-roast.jpg",
+    tint: "from-neutral-900/25 to-transparent",
+  },
+  {
+    step: "04",
+    kicker: "Peak bloom window",
+    title: "Roast → Door in 4.2 days",
+    copy: "Shipped same-day, carbon-neutral. You open at Day 3–5 post-roast — CO₂ rested, aromatics wide open. This is where supermarket coffee dies.",
+    stat: "2–5 day sweet spot",
+    meta: "Compostable • Nitrogen valve",
+    img: "/images/farm-mist.jpg",
+    tint: "from-emerald-900/10 to-transparent",
+  },
+  {
+    step: "05",
+    kicker: "Your brew bar",
+    title: "Designed for lovers",
+    copy: "V60 bloom at 92°C, 1:16. Or pull a 1:2.1 espresso in 29s. Tasting card + water recipe included. First bag 50% off — taste the chain.",
+    stat: "Q-Grader dial-in",
+    meta: "Filter • Espresso • Omni",
+    img: "/images/aroma-lab.jpg",
+    tint: "from-amber-900/10 to-transparent",
+    cta: true,
+  }
+];

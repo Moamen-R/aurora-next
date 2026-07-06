@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fbf7f2;
+  --ink: #18100c;
+}
+
+html, body { height: 100%; }
+body {
+  font-family: var(--font-instrument), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif;
+  background: #fbf7f2;
+  color: #18100c;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.display {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-weight: 450;
+  letter-spacing: -0.025em;
+  line-height: .95;
+}
+
+/* Glassmorphism utility */
+.glass {
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+  background: rgba(255,250,245,.72);
+  border: 1px solid rgba(255,255,255,.55);
+}
+
+/* Subtle grain */
+.grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: .018;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+/* focus */
+:focus-visible {
+  outline: 2px solid #c27845;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Tailwind layer components */
+@layer components {
+  .container-site {
+    @apply max-w-site mx-auto px-7;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-full text-[14.5px] font-[550] px-[22px] py-[13px] border-[1.5px] border-transparent transition-all duration-200;
+  }
+  .btn-primary {
+    @apply bg-espresso text-[#fff7ef] shadow-soft hover:-translate-y-0.5 hover:shadow-lift;
+  }
+  .btn-ghost {
+    @apply border-line-strong text-ink hover:bg-black/[0.035];
+  }
+  .btn-copper {
+    @apply bg-copper text-white hover:bg-copper-dark hover:-translate-y-px;
+  }
+  .eyebrow-pill {
+    @apply inline-flex items-center gap-2.5 bg-white border border-line rounded-full px-3.5 py-[7px] text-[12.5px] text-[#5b4840] shadow-soft;
+  }
+  .kicker {
+    @apply text-[12px] tracking-[0.14em] uppercase text-copper-dark font-semibold;
+  }
+  .card {
+    @apply bg-white border border-line rounded-[20px] shadow-soft;
+  }
+}
